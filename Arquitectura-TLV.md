@@ -1,6 +1,7 @@
 El programa TLV se articula en tres misiones que comparten una misma arquitectura conceptual de aviónica. Las diferencias principales se plantean como configuraciones de redundancia, cadencias y umbrales.
 
-## TLV-1: Operetta – _"Un caso de optimismo"_
+## TLV-1: Operetta
+  - Nombre de misión: _"Un caso de optimismo"_
   - Objetivo: Probar hardware, software y aerodinámica en vuelo.
   - Propulsión: Sólida (**APCP:** _Ammonium Perchlorate Composite Propellant_ o "Propulsor Compuesto de Perclorato de Amonio")
   - Financiamiento esperable:
@@ -16,7 +17,8 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
     + teledetección de bajo alcance,
     + aeronomía (análisis atmosférico).
     ```
-## TLV-2: Crescendo – _"Lo justo y necesario"_
+## TLV-2: Crescendo
+  - Nombre de misión: _"Lo justo y necesario"_
   - Objetivo: Ascender a altura suborbital.
   - Propulsión: Híbrida (**combustible sólido:** cera de parafina, **oxidante líquido:** óxido nitroso)
   - Financiamiento esperable:
@@ -33,7 +35,8 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
     + aeronomía profunda,
     + teledetección de medio alcance.
     ```
-## TLV-3: Pentagramma – _"Bernoulli y su Lemniscata"_
+## TLV-3: Pentagramma
+  - Nombre de misión: _"Bernoulli y su Lemniscata"_
   - Objetivo: Alcanzar órbita estable.
   - Propulsión: Líquida (**combustible:** metano, **oxidante:** oxígeno. Destacan: medición capacitiva, refrigeración regenerativa, presurización autógena)
   - Financiamiento esperable:
