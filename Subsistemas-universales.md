@@ -1,4 +1,4 @@
-**Teoría de Control:**
+## Teoría de Control
 
 - PID/Ziegler-Nichols: _Sólo aplicable cuando el sistema es difícilmente modelable, poco predecible y no se prioriza desempeño._
 
@@ -15,7 +15,8 @@ $$
 
 - EKF (integrado en MIC)
 
-**Hardware:** Alnair Flight Computing Core (AFCC)
+## Hardware
+**Alnair Flight Computing Core (AFCC)**
 - Normas: DO-254/DO-178C (DAL A)
 - Protocolo: COM/MON
 - MCU: **TMS570LC4357** (ECC RAM)
@@ -23,10 +24,14 @@ $$
 - Bus: MIL-STD-1553 (TDMA)
 - Lógica de votación: Si FPGA detecta una discrepancia en COM–MON, desacopla inmediatamente los actuadores mediante Hi-Z Tri-state y deriva y acopla los actuadores al AFCC siguiente. El FPGA del AFCC discrepante mantiene el canal correspondiente deshabilitado hasta recuperación.
 
-**Comunicación y telemetría:** AFCC (MCU + antena omnidireccional) hacia Centro de Control de Misión (parabólica 1.2 m + tracking), cámaras (H-264).
+## Comunicación y telemetría
+AFCC (MCU + antena omnidireccional) hacia Centro de Control de Misión (parabólica 1.2 m + tracking), cámaras (H-264)
 
-**Host:** GitHub Pages' LASU Website (HTML/CSS/JSON)
+## Hosting
+Servidor interno
 
-**Resinas:** Epoxi y derivados
+## Resinas
+Epóxi y derivados
 
-**COPVs:** Capa interna/externa: Aluminio 6061/Fibra de carbono (bobinado de filamentos)
+## COPVs
+Capa interna/externa: Aluminio 6061/Fibra de carbono (bobinado de filamentos)
