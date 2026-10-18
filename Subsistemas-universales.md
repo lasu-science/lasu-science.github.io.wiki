@@ -9,7 +9,8 @@ $$
 - LQR:
 
 $$
-\dot{x}=Ax+Bu,\quad x=\begin{bmatrix}x\\\dot{x}\end{bmatrix}
+\dot{x}=Ax+Bu,\quad x=\begin{bmatrix}x \\
+\dot{x}\end{bmatrix}
 $$
 
 - EKF (integrado en MIC)
