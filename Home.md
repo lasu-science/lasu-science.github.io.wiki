@@ -8,9 +8,7 @@ La documentación constituye una referencia de trabajo para los integrantes y co
 
 Nuestro compromiso es promover una práctica científica rigurosa, una ingeniería fundamentada y una cultura de documentación que permita construir sobre el conocimiento existente.
 
----
-
-# Proyectos
+### Proyectos
 
 |Nombre|Estado|
 |----|-|
@@ -18,7 +16,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |Solaris|Planificando|
 |Φ-CRISPR-Cas9*|Atrasado|
 
-# *Laboratorio
+### *Laboratorio
 
 1. Extractor (filtro HEPA)
 2. Cámara de vacío
