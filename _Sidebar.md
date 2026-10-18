@@ -1,1 +1,1 @@
-Page content*
+Documentación institucional, científica y técnica de LASU. Proyectos, procedimientos, especificaciones y recursos de referencia.
