@@ -2,11 +2,12 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
 
 - **TLV-1: Operetta – _"Un caso de optimismo"_**
   - Objetivo: Probar hardware, software y aerodinámica en vuelo.
+  - Propulsión: Sólida (**APCP:** _Ammonium Perchlorate Composite Propellant_ o "Propulsor Compuesto de Perclorato de Amonio")
   - Financiamiento esperable:
     ```diff
-    + ANII;
-    + INUMET;
-    + FIng.
+    + Agencia Nacional de Investigación e Innovación (ANII);
+    + Instituto Uruguayo de Meteorología (INUMET);
+    + Facultad de Ingeniería, UdelaR (FIng).
     ```
   - Motivaciones económicas:
     ```diff
@@ -17,11 +18,12 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
     ```
 - **TLV-2: Crescendo – _"Lo justo y necesario"_**
   - Objetivo: Ascender a altura suborbital.
+  - Propulsión: Híbrida (**combustible sólido:** cera de parafina, **oxidante líquido:** óxido nitroso)
   - Financiamiento esperable:
     ```diff
     + [TLV-1],
-    - FIng.
-    + FAU.
+    - Facultad de Ingeniería, UdelaR (FIng).
+    + Fuerza Aérea Uruguaya.
     ```
   - Motivaciones económicas:
     ```diff
@@ -33,10 +35,11 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
     ```
 - **TLV-3: Pentagramma – _"Bernoulli y su Lemniscata"_**
   - Objetivo: Alcanzar órbita estable.
+  - Propulsión: Líquida (**combustible:** metano, **oxidante:** oxígeno. Destacan: medición capacitiva, refrigeración regenerativa, presurización autógena)
   - Financiamiento esperable:
     ```diff
     + [TLV-2],
-    + NASA.
+    + National Aeronautics and Space Administration (NASA).
     ```
   - Motivaciones económicas:
     ```diff
