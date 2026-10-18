@@ -6,8 +6,8 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
   - Propulsión: Sólida (**APCP:** _Ammonium Perchlorate Composite Propellant_ o "Propulsor Compuesto de Perclorato de Amonio")
   - Financiamiento esperable:
     ```diff
-    + Agencia Nacional de Investigación e Innovación (ANII);
-    + Instituto Uruguayo de Meteorología (INUMET);
+    + Agencia Nacional de Investigación e Innovación (ANII),
+    + Instituto Uruguayo de Meteorología (INUMET),
     + Facultad de Ingeniería, UdelaR (FIng).
     ```
   - Motivaciones económicas:
