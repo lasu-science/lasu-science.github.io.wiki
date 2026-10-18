@@ -21,3 +21,4 @@ velocidad y la posición de navegación pueden combinar información inercial
 y GNSS.
 
 **Bloque cinematográfico-magnético**
+
