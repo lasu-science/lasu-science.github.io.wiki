@@ -1,5 +1,3 @@
-LASU — Documentación Institucional y Técnica
-
 Bienvenido a la documentación oficial de la Unión Científica Latinoamericana (LASU).
 
 Este espacio reúne la documentación de LASU, proporcionando una base de conocimiento organizada para el desarrollo de proyectos, la investigación, la ingeniería y las operaciones de la organización.
