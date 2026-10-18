@@ -12,9 +12,9 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 |Nombre|Estado|
 |----|-|
-|Helium-3|Planificando|
-|Solaris|Planificando|
-|Φ-CRISPR-Cas9*|Atrasado|
+|Helium-3|![model1](https://img.shields.io/badge/Planificando-yellow)|
+|Solaris|![model1](https://img.shields.io/badge/Planificando-yellow)|
+|Φ-CRISPR-Cas9*|![model1](https://img.shields.io/badge/Atrasado-orange)|
 
 ### *Laboratorio
 
