@@ -14,6 +14,6 @@
 
 **Diseño de hardware:** KiCad
 
-**Planificación y ejecución de misión:** NAIF SPICE, PyKEP, GMAT
+**Planificación y ejecución de misión:** NAIF SPICE (Navigation and Ancillary Information Facility Spacecraft, Planet Instrument, C-matrix, Events), PyKEP, General Mission Analysis Tool (GMAT)
 
 **Edición de informes y reportes:** TexWorks editor & previewer
