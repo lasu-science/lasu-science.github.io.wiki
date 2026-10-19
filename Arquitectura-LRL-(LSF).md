@@ -10,8 +10,6 @@ Principios generales:
 5. Conservar la trazabilidad de los datos, parámetros y procedimientos empleados.
 6. Repetir, comparar y refinar los procedimientos cuando la naturaleza del estudio lo permita.
 
----
-
 ## **Medición**
 
 1. **Calibración**
