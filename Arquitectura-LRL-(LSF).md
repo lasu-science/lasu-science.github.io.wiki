@@ -12,7 +12,7 @@ Principios generales:
 
 ---
 
-1. **Medición**
+## **Medición**
 
     1. **Calibración**
 
@@ -51,7 +51,7 @@ Principios generales:
        - representaciones tridimensionales...
        - ... y/u otras representaciones adecuadas al fenómeno.
 
-2. **Error e incertidumbre**
+## **Error e incertidumbre**
 
     1. **Cifras significativas**
 
@@ -113,7 +113,7 @@ Principios generales:
 
         Estas expresiones suponen, entre otras condiciones, incertidumbres pequeñas y variables independientes. Cuando existan correlaciones entre variables, deberán incorporarse los términos de covarianza correspondientes.
 
-3. **Estadística**
+## **Estadística**
 
      El análisis estadístico podrá incluir, según las características de los datos:
 
@@ -139,7 +139,7 @@ Principios generales:
 
         Cuando resulte apropiado podrán estudiarse distribuciones de probabilidad, incluyendo la distribución normal (Gauss). La elección de una distribución no deberá asumirse únicamente por conveniencia visual; deberá justificarse mediante las características del conjunto de datos y, cuando corresponda, pruebas estadísticas.
 
-4. **Modelo**
+## **Modelo**
    
    El sistema podrá representarse mediante un modelo seleccionado o construido a partir del conocimiento disponible, las observaciones realizadas y las inferencias obtenidas durante el estudio. El modelo podrá ser, según el problema:
    - físico,
@@ -153,7 +153,7 @@ Principios generales:
 
    No se establece una forma única de modelado para todos los experimentos. Cuando exista una formulación matemática apropiada, esta podrá expresarse mediante funciones, ecuaciones algebraicas, ecuaciones diferenciales, sistemas dinámicos, distribuciones estadísticas, relaciones constitutivas u otras estructuras matemáticas. Los parámetros desconocidos del modelo podrán determinarse mediante información teórica, mediciones, inferencia, ajuste de datos u otros procedimientos apropiados.
 
-5. **Simulación**
+## **Simulación**
 
    Cuando el modelo permita una representación computacional, podrá utilizarse para generar resultados y estudiar el comportamiento del sistema bajo condiciones definidas. En sistemas descritos mediante ecuaciones diferenciales, la integración numérica podrá generar series temporales o espaciales de datos.
 
@@ -207,7 +207,7 @@ Principios generales:
 
       En estudios mecánicos podrán utilizarse herramientas como Blender, Cinema 4D u otras herramientas equivalentes. La visualización constituye una representación de los resultados y no sustituye su análisis cuantitativo.
 
-6. **Comparación y validación**
+## **Comparación y validación**
 
    Cuando existan datos independientes o experimentales adecuados, los resultados del modelo podrán compararse con ellos. Entre las métricas posibles se encuentran:
    **Error absoluto medio:**
@@ -234,7 +234,7 @@ Principios generales:
    
    La métrica utilizada deberá corresponder al propósito del análisis. Ninguna métrica individual determina por sí sola la validez de un modelo.
 
-7. **Análisis y conclusión**
+## **Análisis y conclusión**
 
    Los resultados deberán analizarse considerando:
    - comportamiento observado,
@@ -250,13 +250,13 @@ Principios generales:
 
    Las conclusiones deberán distinguir entre resultados directamente observados, resultados inferidos y resultados dependientes del modelo empleado.
 
-8. **Comparación y refinamiento**
+## **Comparación y refinamiento**
    
    Cuando existan nuevos experimentos, datos o condiciones de estudio, los resultados podrán compararse con estudios anteriores. El procedimiento podrá continuar mediante una sucesión similar a la forma: Medición → Análisis → Modelo → Simulacón → Comparación → Ajuste → Medición → ...
 
    El ciclo no deberá interpretarse como obligatorio para todo estudio. Su aplicación dependerá de la naturaleza del problema.
 
-9. **Divergencia e inestabilidad**
+## **Divergencia e inestabilidad**
 
    El término divergencia deberá reservarse para comportamientos en los que una solución, estimación o procedimiento se aleja de un comportamiento acotado o esperado según el contexto matemático o computacional correspondiente. El ruido experimental, la interferencia, los valores atípicos y la inestabilidad numérica deberán tratarse como fenómenos diferenciados. Para reducir errores experimentales podrán emplearse, cuando corresponda:
    
