@@ -12,7 +12,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 |A (nombre de característica)|B (valor de capa, milímetros)|C (descripción)|
 |----------------------------|-----------------------------|---------------|
-|```R_ext```|$245$|Radio total|
+|```R_ext```|$165$|Radio total|
 |```R_grano_int```|$80$|Radio interno del grano|
 |```R_grano_ext```|$121$|Radio externo del grano|
 |```G_liner```|$1$|Grosor del liner (Epoxi)|
