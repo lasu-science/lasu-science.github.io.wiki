@@ -14,8 +14,8 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |----------------------------|-----------------------------|---------------|
 |```R_ext```|$165$|Radio exterior del fuselaje|
 |```R_grano_int```|$80$|Radio interno del grano|
-|```R_grano_ext```|$113$|Radio externo del grano|
-|```G_liner```|$4$|Grosor del liner (Epoxi)|
+|```R_grano_ext```|$116$|Radio externo del grano|
+|```G_liner```|$1$|Grosor del liner (Epoxi)|
 |```G_aislante```|$8$|Grosor del aislante (EPDM)|
 |```G_carcasa```|$4$|Grosor de la carcasa interna (acero 4130)|
 |```G_anular```|$32$|Volumen auxiliar para electrónica|
