@@ -1,5 +1,5 @@
 ### Algunos archivos de Google Colab;
-|Título|Enlace (Google Colab)|
+|Título|Enlace|
 |------|---------------------|
 |Rocket Engine Designer|[![model1](https://img.shields.io/badge/RED-grey)](#)|
 |Aerodynamic Analysis for Solid rocket boosters|[![model1](https://img.shields.io/badge/AAS-green)](https://colab.research.google.com/drive/1ShaFWHmU5-1tDphwOsu5Ql5t3QbTHPZ0?usp=sharing)|
