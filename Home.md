@@ -46,20 +46,14 @@ $$
 v_e=\sqrt{2\Gamma RT_c\left(1-\left(\frac{p_e}{p_c}\right)^{\Gamma^{-1}}\right)},\quad\Gamma=\frac{\gamma}{\gamma-1}
 $$
 
-**Sistema de Redundancia por Fusión Matricial (MMRS: _Matrix Marging Redundancy System_)**
-
-Pipeline de diseño
-1. FreeCAD (geometría)
-2. CfdOF (dominio, malla, solver)
-3. ```rhoCentralFoam``` (ajuste paramétrico en régimen supersónico)
-4. ParaView
-
-Diseño FADS
-
+**FADS**
+1. Diseño
+2. Simulación (dominio, malla, solver + ```rhoCentralFoam```//ajuste paramétrico en régimen supersónico)
+4. Observación
 5. Inducción de presiones en inlets
-6. Tabla CFD (Mach, $\alpha$, $\beta$) → (P1...P7)
-7. Regresión → coeficientes Final Prediction Error (FPE)
-8. MMRC (calibrado)
+6. Tabla CFD (Mach, $\alpha$, $\beta$) → ($P_1\dots P_7$)
+7. Regresión → coeficientes de error de predicción
+8. Trasladar calibración a MMRC
 
 ### Proyectos
 
