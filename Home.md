@@ -18,7 +18,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```G_liner```|$1$|Grosor del liner (Epoxi)|
 |```G_aislante```|$8$|Grosor del aislante (EPDM)|
 |```G_carcasa```|$4$|Grosor de la carcasa interna (acero 4130)|
-|```G_anular```|$32$|Volumen auxiliar para electrónica|
+|```G_anular```|$32$|Grosor auxiliar para electrónica|
 |```G_fuselaje```|$4$|Grosor del fuselaje externo (aluminio)|
 |```H_total```|$5500$|Altura total|
 |```H_nariz```|$600$|Altura de la nariz cónica|
