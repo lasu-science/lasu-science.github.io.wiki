@@ -17,8 +17,8 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```R_grano_ext```|$113$|Radio externo del grano|
 |```G_liner```|$4$|Grosor del liner (Epoxi)|
 |```G_aislante```|$8$|Grosor del aislante (EPDM)|
-|```G_carcasa```|$7$|Grosor de la carcasa interna (acero 4130)|
-|```G_anular```|$29$|Volumen auxiliar para electrónica|
+|```G_carcasa```|$4$|Grosor de la carcasa interna (acero 4130)|
+|```G_anular```|$32$|Volumen auxiliar para electrónica|
 |```G_fuselaje```|$4$|Grosor del fuselaje externo (aluminio)|
 |```H_total```|$5500$|Altura total|
 |```H_nariz```|$600$|Altura de la nariz cónica|
