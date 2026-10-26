@@ -23,8 +23,8 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```H_total```|$5500$|Altura total|
 |```H_nariz```|$600$|Altura de la nariz cónica|
 |```H_control```|$400$|Altura de la bahía de aviónica|
-|```H_motor```|$3500$|Altura de la sección de motor|
 |```H_recuperacion```|$500$|Altura de la sección de paracaídas y rejillas de frenado|
+|```H_motor```|$3500$|Altura de la sección de motor|
 |```H_tobera```|$500$|Altura de la sección de tobera|
 
 |Requisito|Descripción|
