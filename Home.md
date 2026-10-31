@@ -10,22 +10,22 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 ### Ficha técnica confirmada de TLV-1
 
-|A (nombre de característica)|B (valor de capa, milímetros)|C (descripción)|
-|----------------------------|-----------------------------|---------------|
-|```R_ext```|$165$|Radio total|
-|```R_grano_int```|$80$|Radio interno del grano|
-|```R_grano_ext```|$121$|Radio externo del grano|
-|```G_liner```|$1$|Grosor del liner (Epoxi)|
-|```G_aislante```|$8$|Grosor del aislante (EPDM)|
-|```G_carcasa```|$4$|Grosor de la carcasa interna (acero 4130)|
-|```G_anular```|$27$|Grosor auxiliar para electrónica|
-|```G_fuselaje```|$4$|Grosor del fuselaje externo (aluminio)|
-|```H_total```|$5500$|Altura total|
-|```H_nariz```|$600$|Altura de la nariz cónica|
-|```H_control```|$400$|Altura de la bahía de aviónica|
-|```H_recuperacion```|$500$|Altura de la sección de paracaídas y rejillas de frenado|
-|```H_motor```|$3500$|Altura de la sección de motor|
-|```H_tobera```|$500$|Altura de la sección de tobera|
+|A (nombre de característica)|B (valor de capa, milímetros)|C (descripción)|D (especificaciones)|
+|----------------------------|-----------------------------|---------------|--------------------|
+|```R_ext```|$\sum R+\sum G$|Radio total||
+|```R_grano_int```|$80$|Radio interno del grano||
+|```R_grano_ext```|$121$|Radio externo del grano||
+|```G_liner```|$1$|Grosor del liner|`*DGEBA;hardener amina cicloalifática;*LP3: 1;0,5;1 (%P/P)`|
+|```G_aislante```|$8$|Grosor del aislante|Caucho Etileno-Propileno-Dieno-Monómero (EPDM)|
+|```G_carcasa```|$4$|Grosor de la carcasa interna|Acero 4130 Cromo-Moliebdeno (0,3% Carbono)|
+|```G_anular```|$27$|Grosor auxiliar para electrónica||
+|```G_fuselaje```|$4$|Grosor del fuselaje externo|Aluminio|
+|```H_total```|$\sum H$|Altura total||
+|```H_nariz```|$600$|Altura de la nariz cónica||
+|```H_control```|$400$|Altura de la bahía de aviónica||
+|```H_recuperacion```|$500$|Altura de la sección de paracaídas y rejillas de frenado||
+|```H_motor```|$3500$|Altura de la sección de motor||
+|```H_tobera```|$500$|Altura de la sección de tobera||
 
 |Requisito|Descripción|
 |---------|-----------|
