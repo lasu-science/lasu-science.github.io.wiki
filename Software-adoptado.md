@@ -8,9 +8,7 @@
 - **Cómputo rápido, análisis matemático y procesamiento de datos:** Python + Microsoft Excel (latest stables)
 - **Software de a bordo:** Python (latest stable) (encargos no críticos) + C++ (latest stable) (procesamiento y cómputo esencial)
 
-**Diagramado:** Lucidchart, Microsoft Visio
-
-**Esquematización y conceptualización:** GeoGebra, Desmos
+**Esquematización y conceptualización:** GeoGebra y Microsoft Visio
 
 **Diseño de hardware:** KiCad
 
