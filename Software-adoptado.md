@@ -8,7 +8,7 @@
 - **Cómputo rápido, análisis matemático y procesamiento de datos:** Python + Microsoft Excel [latest stables]
 - **Software de a bordo:** Python [latest stable] (tareas no-críticas) + C++ (latest stable)
 
-**Esquematización y conceptualización:** [diagrams.net](https://app.diagrams.net)
+**Esquematización y conceptualización:** <a href="https://app.diagrams.net" target="_blank">diagrams.net</a>
 
 **Análisis matemático**: GeoGebra
 
