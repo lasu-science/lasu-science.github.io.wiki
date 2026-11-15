@@ -12,7 +12,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 |A (nombre de característica)|B (valor de capa, milímetros)|C (descripción)|D (especificaciones)|
 |----------------------------|-----------------------------|---------------|--------------------|
-|```R_ext```|$\sum (R+G)$|Radio total||
+|```R_ext```|$\sum G+R_grano_ext$|Radio total||
 |```R_grano_int```|$80$|Radio interno del grano||
 |```R_grano_ext```|$121$|Radio externo del grano||
 |```G_liner```|$1$|Grosor del liner|`*DGEBA;hardener amina cicloalifática;*LP3: 1;0,5;1 (%P/P)`|
