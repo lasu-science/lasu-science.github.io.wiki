@@ -17,7 +17,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```R_grano_ext```|$121$|Radio externo del grano||
 |```G_liner```|$1$|Grosor del liner|`*DGEBA;hardener amina cicloalifática;*LP3: 1;0,5;1 (%P/P)`|
 |```G_aislante```|$8$|Grosor del aislante|Caucho Etileno-Propileno-Dieno-Monómero (EPDM)|
-|```G_carcasa```|$4$|Grosor de la carcasa interna|Acero 4130 Cromo-Moliebdeno (0,3% Carbono)|
+|```G_carcasa```|$4$|Grosor de la carcasa interna|Acero 4130 Cromo-Molibdeno (0,3% Carbono)|
 |```G_anular```|$27$|Grosor auxiliar para electrónica||
 |```G_fuselaje```|$4$|Grosor del fuselaje externo|Aluminio|
 |```H_total```|$\sum H$|Altura total||
@@ -29,7 +29,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 |Requisito|Descripción|
 |---------|-----------|
-|```REQ-1```: Vuelo estable|$\textrm{AoA}$<sub>max</sub>$\le2°,\quad\omega$<sub>roll</sub>$\le\frac{1}{10}\frac{\text{rad}}{\text{s}}$|
+|```REQ-1```: Vuelo estable|$\textrm{AoA}$<sub>max</sub>$\le2°,\quad\omega$<sub>roll</sub>$\le\frac{1}{3}\frac{\text{rad}}{\text{s}}$|
 |```REQ-2```: Aterrizaje preciso|$\text{error}\lt50\text{ m}$|
 |```REQ-3```: Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
 |```REQ-4```: Integridad estructural|$\text{FdS}\ge1.6$|
