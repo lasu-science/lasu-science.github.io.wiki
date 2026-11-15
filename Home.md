@@ -68,15 +68,8 @@ Ambas obtenidas de las ecuaciones de flujo compresible cuasiunidimensional e ise
 
 ### *Laboratorio
 
-1. Extractor (filtro HEPA)
-2. Cámara de vacío
-3. Termostato + higrostato
-4. Conductímetro, refractómetro, hidrómetro
-5. Almacenamiento de vidrio borosilicato para reactivos
-6. Mecanismo de hidrometalurgia
-7. Centrífuga de mesa
-8. Destilador
-9. Espectrómetro de masas
-10. Baño de Ultrasonido de Alta Frecuencia (UHFB)
-11. Microscopio electrónico
-12. Mecanismo de criogenia
+El laboratorio Φ-CRISPR-Cas9 requiere equipamiento especializado para desarrollar investigaciones en biotecnología, biología molecular y caracterización fisicoquímica de materiales. Los sistemas de extracción con filtración HEPA, regulación de temperatura y humedad, almacenamiento de vidrio borosilicato y criogenia permitirán establecer condiciones ambientales y de conservación adecuadas, mientras que la cámara de vacío, el destilador y el baño de ultrasonido facilitarán distintos procesos de preparación, acondicionamiento y tratamiento de muestras.
+
+La instrumentación analítica, compuesta por conductímetro, refractómetro, hidrómetro, centrífuga de mesa, espectrómetro de masas y microscopio electrónico, permitirá medir propiedades fisicoquímicas, separar componentes y caracterizar muestras con distintos niveles de precisión y resolución. Por su parte, el mecanismo de hidrometalurgia estará destinado a procesos específicos de separación y recuperación de materiales, siempre que estos formen parte de las líneas experimentales del proyecto.
+
+La incorporación de estos recursos busca fortalecer la autonomía técnica del laboratorio, mejorar la reproducibilidad de los experimentos y ampliar sus capacidades de análisis e investigación. La selección y adquisición se realizarán progresivamente, priorizando las necesidades científicas, la seguridad, los costes operativos y la posibilidad de establecer colaboraciones con instituciones que dispongan de equipamiento avanzado.
