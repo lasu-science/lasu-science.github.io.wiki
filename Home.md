@@ -53,7 +53,7 @@ $$
 $$
 
 $$
-\frac{A}{A^{*}}=\frac{1}{M}\left[\frac{2}{\gamma+1}\left(1+\frac{\gamma-1}{2}M^2\right)\right]^{\frac{\gamma+1}{2(\gamma-1)}}
+\frac{A}{A^{*}}=\frac{1}{\text{Ma}}\left[\frac{2}{\gamma+1}\left(1+\frac{\gamma-1}{2}\text{Ma}^2\right)\right]^{\frac{\gamma+1}{2(\gamma-1)}}
 $$
 
 Ambas obtenidas de las ecuaciones de flujo compresible cuasiunidimensional e isentrópico.
