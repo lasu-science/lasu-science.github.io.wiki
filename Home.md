@@ -27,12 +27,12 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```H_motor```|$3500$|Altura de la sección de motor||
 |```H_tobera```|$500$|Altura de la sección de tobera||
 
-|Requisito|Descripción|
-|---------|-----------|
-|```REQ-1```: Vuelo estable|$\textrm{AoA}$<sub>max</sub>$\le2°,\quad\omega$<sub>roll</sub>$\le\frac{1}{3}\frac{\text{rad}}{\text{s}}$|
-|```REQ-2```: Aterrizaje preciso|$\text{error}\lt50\text{ m}$|
-|```REQ-3```: Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
-|```REQ-4```: Integridad estructural|$\text{FdS}\ge1.6$|
+|Identificador|Requisito|Descripción|
+|-------------|---------|-----------|
+|```REQ-1```|Vuelo estable|$\textrm{AoA}$<sub>max</sub>$\le2°,\quad\omega$<sub>roll</sub>$\le\frac{1}{3}\frac{\text{rad}}{\text{s}}$|
+|```REQ-2```|Aterrizaje preciso|$\text{error}\lt50\text{ m}$|
+|```REQ-3```|Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
+|```REQ-4```|Integridad estructural|$\text{FdS}\ge1.6$|
 
 Secuencia de ignición:
 1. Descarga por arco eléctrico (AFCC)
