@@ -46,14 +46,17 @@ $$
 v_e=\sqrt{2\Gamma RT_c\left(1-\left(\frac{p_e}{p_c}\right)^{\Gamma^{-1}}\right)},\quad\Gamma=\frac{\gamma}{\gamma-1}
 $$
 
-**FADS**
-1. Diseño
-2. Simulación (dominio, malla, solver + ```rhoCentralFoam```//ajuste paramétrico en régimen supersónico)
-4. Observación
-5. Inducción de presiones en inlets
-6. Tabla CFD (Mach, $\alpha$, $\beta$) → ($P_1\dots P_7$)
-7. Regresión → coeficientes de error de predicción
-8. Trasladar calibración a MMRC
+Asimismo, se cumplen:
+
+$$
+\dot{m}=\frac{Ap_t}{\sqrt{T_t}}\cdot\sqrt{\frac{\gamma M}{R}}\cdot\text{Ma}\left(1+\frac{\gamma-1}{2}\text{Ma}^2\right)^{-\frac{\gamma+1}{2(\gamma-1}}
+$$
+
+$$
+\frac{A}{A^{*}}=\frac{1}{M}\left[\frac{2}{\gamma+1}\left(1+\frac{\gamma-1}{2}M^2\right)\right]^{\frac{\gamma+1}{2(\gamma-1)}}
+$$
+
+Ambas obtenidas de las ecuaciones de flujo compresible cuasiunidimensional e isentrópico.
 
 ### Proyectos
 
