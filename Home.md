@@ -43,7 +43,7 @@ Secuencia de ignición:
 La velocidad de escape es aproximable mediante la expresión que se muestra a continuación.
 
 $$
-v_e=\sqrt{2\Gamma RT_c\left(1-\left(\frac{p_e}{p_c}\right)^{\Gamma^{-1}}\right)},\quad\Gamma=\frac{\gamma}{\gamma-1}
+v_e=\sqrt{\frac{2\gamma RT_c}{\gamma-1}\left(1-\left(\frac{p_e}{p_c}\right)^\frac{\gamma}{\gamma-1}\right)}
 $$
 
 Asimismo, se cumplen:
