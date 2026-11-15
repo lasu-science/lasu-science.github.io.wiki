@@ -1,6 +1,6 @@
 El programa TLV se articula en tres misiones que comparten una misma arquitectura conceptual de aviónica. Las diferencias principales se plantean como configuraciones de redundancia, cadencias y umbrales.
 
-## TLV-1: Operetta
+## TLV-1
   - Nombre de misión: _"Un caso de optimismo"_
   - Objetivo: Probar hardware, software y aerodinámica en vuelo.
   - Propulsión: Sólida (**APCP:** _Ammonium Perchlorate Composite Propellant_ o "Propulsor Compuesto de Perclorato de Amonio")
@@ -17,8 +17,8 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
     + teledetección de bajo alcance,
     + aeronomía (análisis atmosférico).
     ```
-## TLV-2: Crescendo
-  - Nombre de misión: _"Lo justo y necesario"_
+## TLV-2
+  - Nombre de misión: _"La epifanía del héroe romántico"_
   - Objetivo: Ascender a altura suborbital.
   - Propulsión: Híbrida (**combustible sólido:** cera de parafina, **oxidante líquido:** óxido nitroso)
   - Financiamiento esperable:
@@ -35,7 +35,7 @@ El programa TLV se articula en tres misiones que comparten una misma arquitectur
     + aeronomía profunda,
     + teledetección de medio alcance.
     ```
-## TLV-3: Pentagramma
+## TLV-3
   - Nombre de misión: _"Bernoulli y su Lemniscata"_
   - Objetivo: Alcanzar órbita estable.
   - Propulsión: Líquida (**combustible:** metano, **oxidante:** oxígeno. Destacan: medición capacitiva, refrigeración regenerativa, presurización autógena)
@@ -57,4 +57,4 @@ La idea de reutilización es que la lógica general permanezca estable y que las
 |Designación|Resumen|
 |---------|-------|
 |**Air Data Computer MIL-STD-810 bus ARINC 429**|Subsistema que garantiza la durabilidad de un producto frente a factores como vibraciones, temperaturas extremas, humedad y caídas.|
-|**Flush Air Data System (FADS)**|Sistema de aviónica que calcula parámetros de vuelo críticos (velocidad, altitud, ángulo de ataque y de resbalamiento) utilizando una matriz de sensores (MMRC) de presión instalados al ras del fuselaje, eliminando la necesidad de las tradicionales sondas externas o tubos Pitot.|
+|**Flush Air Data System (FADS)**|Sistema de aviónica que calcula parámetros de vuelo críticos (velocidad, altitud, ángulo de ataque y de resbalamiento) utilizando una matriz de sensores (MMRC) de presión instalados al ras del fuselaje, eliminando la necesidad de las tradicionales sondas externas o tubos Pitot.<br>1. Diseño y simulación (dominio, malla, solver + ```rhoCentralFoam```//ajuste paramétrico en régimen supersónico)<br>2. Observación inductiva de presiones en inlets<br>3. Tabla CFD (Mach, $\alpha$, $\beta$) → ($P_1\dots P_7$)<br>4. Regresión → coeficientes de error de predicción<br>5. Trasladar calibración a MMRC.|
