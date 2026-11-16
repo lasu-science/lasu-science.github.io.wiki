@@ -12,9 +12,9 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 |A (nombre de característica)|B (valor de capa, milímetros)|C (descripción)|D (especificaciones)|
 |----------------------------|-----------------------------|---------------|--------------------|
-|```R_ext```|$\sum G+R_\text{grano ext}$|Radio total||
-|```R_grano_int```|$80$|Radio interno del grano||
-|```R_grano_ext```|$121$|Radio externo del grano||
+|```R_ext```|$\sum G+R_C$|Radio total||
+|```R_C```|$80$|Radio de la cámara de combustión||
+|```G_grano```|$31$|Grosor del grano||
 |```G_liner```|$1$|Grosor del liner|`(DGEBA+Thiokol LP-3);hardener isoforondiamina: (1:1):0,5 (% p/p)`|
 |```G_aislante```|$8$|Grosor del aislante|Caucho Etileno-Propileno-Dieno-Monómero (EPDM)|
 |```G_carcasa```|$4$|Grosor de la carcasa interna|Acero 4130 Cromo-Molibdeno (0,3% Carbono)|
