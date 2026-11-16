@@ -34,13 +34,13 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```REQ-3```|Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
 |```REQ-4```|Integridad estructural|$\text{Factor de Seguridad}\ge1.6$|
 
-Secuencia de ignición:
-1. Descarga por arco eléctrico (AFCC)
-2. Primer igniter (filamento $\text{NiCr}$)
-3. Segundo igniter (cápsula detonante $\text{BKNO}_3$)
-4. Ignición principal
+### Secuencia de ignición
 
-La velocidad de escape es aproximable mediante la expresión que se muestra a continuación.
+Primer igniter (filamento $\text{NiCr}$)<br>Segundo igniter (cápsula detonante $\text{BKNO}_3$)
+
+### Análisis Físico–Matemático preliminar
+
+La velocidad de escape de los gases de combustión es aproximable mediante la expresión que se muestra a continuación.
 
 $$
 v_e=\sqrt{\frac{2\gamma RT_c}{\gamma-1}\left(1-\left(\frac{p_e}{p_c}\right)^\frac{\gamma}{\gamma-1}\right)}
@@ -58,7 +58,7 @@ $$
 
 Ambas obtenidas de las ecuaciones de flujo compresible cuasiunidimensional e isentrópico.
 
-### Proyectos
+## Proyectos
 
 |Nombre|Estado|Ejecución|
 |----|-|-|
@@ -66,9 +66,7 @@ Ambas obtenidas de las ecuaciones de flujo compresible cuasiunidimensional e ise
 |Solaris|![model1](https://img.shields.io/badge/Planificando-yellow)|En serie|
 |Φ-CRISPR-Cas9*|![model1](https://img.shields.io/badge/Atrasado-orange)|En paralelo|
 
-### *Laboratorio
-
-El laboratorio Φ-CRISPR-Cas9 requiere equipamiento especializado para desarrollar investigaciones en biotecnología, biología molecular y caracterización fisicoquímica de materiales. Los sistemas de extracción con filtración HEPA, regulación de temperatura y humedad, almacenamiento de vidrio borosilicato y criogenia permitirán establecer condiciones ambientales y de conservación adecuadas, mientras que la cámara de vacío, el destilador y el baño de ultrasonido facilitarán distintos procesos de preparación, acondicionamiento y tratamiento de muestras.
+*El laboratorio Φ-CRISPR-Cas9 requiere equipamiento especializado para desarrollar investigaciones en biotecnología, biología molecular y caracterización fisicoquímica de materiales. Los sistemas de extracción con filtración HEPA, regulación de temperatura y humedad, almacenamiento de vidrio borosilicato y criogenia permitirán establecer condiciones ambientales y de conservación adecuadas, mientras que la cámara de vacío, el destilador y el baño de ultrasonido facilitarán distintos procesos de preparación, acondicionamiento y tratamiento de muestras.
 
 La instrumentación analítica, compuesta por conductímetro, refractómetro, hidrómetro, centrífuga de mesa, espectrómetro de masas y microscopio electrónico, permitirá medir propiedades fisicoquímicas, separar componentes y caracterizar muestras con distintos niveles de precisión y resolución. Por su parte, el mecanismo de hidrometalurgia estará destinado a procesos específicos de separación y recuperación de materiales, siempre que estos formen parte de las líneas experimentales del proyecto.
 
