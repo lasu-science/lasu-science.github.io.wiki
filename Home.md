@@ -10,8 +10,8 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 ### Ficha técnica confirmada de TLV-1
 
-|A (nombre de característica)|B (valor de capa, milímetros)|C (descripción)|D (especificaciones)|
-|----------------------------|-----------------------------|---------------|--------------------|
+|A1 (nombre de característica)|B1 (valor de capa, milímetros)|C1 (descripción)|D1 (observaciones)|
+|-----------------------------|------------------------------|----------------|---------------------|
 |```R_ext```|$\sum G+R_C$|Radio total||
 |```R_C```|$80$|Radio de la cámara de combustión|Sistema abierto|
 |```G_grano```|$31$|Grosor del grano|Compuesto de Perclorato de Amonio (APCP)|
@@ -20,12 +20,17 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```G_carcasa```|$4$|Grosor de la carcasa interna|Acero 4130 Cromo-Molibdeno (0,3% Carbono)|
 |```G_anular```|$27$|Grosor auxiliar para electrónica||
 |```G_fuselaje```|$4$|Grosor del fuselaje externo|Aluminio|
-|```H_total```|$\sum H$|Altura total||
-|```H_nariz```|$600$|Altura de la nariz cónica||
-|```H_control```|$400$|Altura de la bahía de aviónica||
-|```H_recuperacion```|$500$|Altura de la sección de paracaídas y rejillas de frenado||
-|```H_motor```|$3500$|Altura de la sección de motor||
-|```H_tobera```|$500$|Altura de la sección de tobera||
+|```L_total```|$\sum H$|Longitud total||
+|```L_nariz```|$600$|Longitud de la nariz cónica||
+|```L_control```|$400$|Longitud de la bahía de aviónica||
+|```L_recuperacion```|$500$|Longitud de la sección de paracaídas y rejillas de frenado||
+|```L_motor```|$3500$|Longitud de la sección de motor||
+|```L_tobera```|$500$|Longitud de la sección de tobera||
+
+|A2 (nombre de característica)|B2 (valor de ángulo, grados*)|C2 (descripción)|D2 (especificaciones)|
+|-----------------------------|-----------------------------|----------------|---------------------|
+|```A_conv```|$22.5$|Ángulo de la sección convergente de la tobera||
+|```A_div```|$2A_\text{conv}$|Ángulo de la sección divergente de la tobera||
 
 |Identificador|Requisito|Descripción|
 |-------------|---------|-----------|
@@ -33,6 +38,8 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```REQ-2```|Aterrizaje preciso|$\text{error}\lt50\text{ m}$|
 |```REQ-3```|Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
 |```REQ-4```|Integridad estructural|$\text{Factor de Seguridad}\ge1.6$|
+
+> *Aclaración sobre el sistema referencial del inciso de la columna B2: **Respecto a las paralelas del eje longitudinal secantes con el primer punto desde la sección posterior a la anterior.**
 
 ### Secuencia de ignición
 
