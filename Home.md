@@ -27,7 +27,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```L_motor```|$3500$|Longitud de la sección de motor||
 |```L_tobera```|$500$|Longitud de la sección de tobera||
 
-|A2 (nombre de característica)|B2 (valor de ángulo, grados*)|C2 (descripción)|D2 (especificaciones)|
+|A2 (nombre de característica)|B2 (valor de ángulo, grados)|C2 (descripción)|D2 (especificaciones)|
 |-----------------------------|-----------------------------|----------------|---------------------|
 |```A_conv```|$22.5$|Ángulo de la sección convergente de la tobera||
 |```A_div```|$2A_\text{conv}$|Ángulo de la sección divergente de la tobera||
@@ -39,7 +39,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```REQ-3```|Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
 |```REQ-4```|Integridad estructural|$\text{Factor de Seguridad}\ge1.6$|
 
-> *Aclaración sobre el sistema referencial del inciso de la columna B2: **Respecto a las paralelas del eje longitudinal secantes con el primer punto desde la sección posterior a la anterior.**
+> Inciso aclarativo sobre el sistema referencial de la columna B2: **Respecto a las paralelas del eje longitudinal secantes con el primer punto desde la sección posterior a la anterior.**
 
 ### Secuencia de ignición
 
