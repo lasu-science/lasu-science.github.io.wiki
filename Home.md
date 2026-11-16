@@ -34,7 +34,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 
 |Identificador|Requisito|Descripción|
 |-------------|---------|-----------|
-|```REQ-1```|Vuelo estable|$\textrm{AoA}$<sub>max</sub>$\le2°,\quad\omega$<sub>roll</sub>$\le\frac{1}{3}\frac{\text{rad}}{\text{s}}$|
+|```REQ-1```|Vuelo estable|$\textrm{AoA}$<sub>max</sub>$\le2°,\quad\omega$<sub>roll</sub>$\le\frac{1}{2}\frac{\text{rad}}{\text{s}}$|
 |```REQ-2```|Aterrizaje preciso|$\text{error}\lt50\text{ m}$|
 |```REQ-3```|Telemetría y conectividad|Conexión ininterrumpida, estable e instantánea|
 |```REQ-4```|Integridad estructural|$\text{Factor de Seguridad}\ge1.6$|
