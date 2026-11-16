@@ -20,7 +20,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |```G_carcasa```|$4$|Grosor de la carcasa interna|Acero 4130 Cromo-Molibdeno (0,3% Carbono)|
 |```G_anular```|$27$|Grosor auxiliar para electrónica||
 |```G_fuselaje```|$4$|Grosor del fuselaje externo|Aluminio|
-|```L_total```|$\sum H$|Longitud total||
+|```L_total```|$\sum L$|Longitud total||
 |```L_nariz```|$600$|Longitud de la nariz cónica||
 |```L_control```|$400$|Longitud de la bahía de aviónica||
 |```L_recuperacion```|$500$|Longitud de la sección de paracaídas y rejillas de frenado||
