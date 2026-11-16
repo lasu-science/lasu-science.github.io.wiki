@@ -30,7 +30,7 @@ Nuestro compromiso es promover una práctica científica rigurosa, una ingenier�
 |A2 (nombre de característica)|B2 (valor de ángulo, grados)|C2 (descripción)|D2 (especificaciones)|
 |-----------------------------|-----------------------------|----------------|---------------------|
 |```A_conv```|$22.5$|Ángulo de la sección convergente de la tobera||
-|```A_div```|$2A_\text{conv}$|Ángulo de la sección divergente de la tobera||
+|```A_div```|$45$|Ángulo de la sección divergente de la tobera||
 
 |Identificador|Requisito|Descripción|
 |-------------|---------|-----------|
