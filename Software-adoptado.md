@@ -1,6 +1,6 @@
 **Alojamiento principal**: GitHub (presentación, hosting web y documentación)
 
-**Modelado**: Zoo Design Studio, FreeCAD + Python / Blender [+ ND Primitives addon] (OnShape para ensamblaje preliminar)
+**Modelado**: Zoo Design Studio, Blender [+ ND Primitives addon]
 
 **Simulación computacional de fluidos (CFD) y multifísicas**: Open Field Operation and Manipulation (OpenFOAM) + ParaView, CfdOf (FreeCAD)
 
