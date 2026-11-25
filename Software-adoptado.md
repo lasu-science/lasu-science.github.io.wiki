@@ -1,4 +1,4 @@
-**Alojamiento principal**: GitHub (presentación, hosting web y documentación)
+**Alojamiento principal**: GitHub (web y documentación)
 
 **Modelado**: FreeCAD + Python / Blender [+ Non-Destructive Parametric Primitives addon] (OnShape: ensamblaje preliminar)
 
