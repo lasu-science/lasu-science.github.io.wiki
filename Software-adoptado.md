@@ -2,7 +2,7 @@
 
 **Modelado**: FreeCAD + Python / Blender [+ Non-Destructive Parametric Primitives addon] (OnShape: ensamblaje preliminar)
 
-**Simulación computacional de fluidos (CFD) y multifísicas**: Open Field Operation and Manipulation (OpenFOAM) + ParaView, CfdOf (FreeCAD)
+**Simulación computacional de fluidos (CFD) y multifísicas**: Open Field Operation and Manipulation (OpenFOAM) + ParaView / CfdOf (FreeCAD)
 
 **Lenguajes informáticos**
 - **Cómputo rápido, análisis matemático y procesamiento de datos:** Python + Microsoft Excel [latest stables]
